@@ -40,7 +40,7 @@ class AppDatabase extends Dexie {
   messages!: Table<Message, string>;
 
   constructor() {
-    super('ddd-firma');
+    super('pogromcy-firma');
     // Zmiana schematu to zawsze nowy this.version(n) z upgrade(). Starych wersji nie wolno
     // edytować ani usuwać, bo Dexie migruje na ich podstawie dane z urządzenia.
     // Numery wersji są wpisane na stałe: SCHEMA_VERSION to tylko najnowsza z nich.

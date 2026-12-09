@@ -15,7 +15,7 @@ import { useOnce } from '../ui/once';
 import { Icon } from '../ui/icons';
 import { Badge, Empty, Group, Loading, Page, Row } from '../ui/kit';
 
-const SEEN_KEY = 'ddd:powiadomienia-widziane';
+const SEEN_KEY = 'pf:powiadomienia-widziane';
 
 /** „11.11.2026 14:05” z chwili zapisu (czas polski). */
 const when = (iso: string) => `${formatDate(dayInWarsaw(iso))} ${clockInWarsaw(iso)}`;

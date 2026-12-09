@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const KEY = 'ddd:raport-z-km';
+const KEY = 'pf:raport-z-km';
 
 /** Czy raport (ekran i PDF) pokazuje kilometry. Domyślnie bez; wybór zostaje na tym telefonie. */
 export function useReportKm(): [boolean, (value: boolean) => void] {

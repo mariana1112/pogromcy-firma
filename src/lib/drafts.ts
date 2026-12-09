@@ -3,8 +3,8 @@
  * Pulpit pokazuje je w „Do dokończenia”.
  */
 
-export const NEW_ORDER_DRAFT_KEY = 'ddd-szkic-zlecenia';
-export const EDIT_DRAFT_PREFIX = 'ddd-edycja-zlecenia-';
+export const NEW_ORDER_DRAFT_KEY = 'pf-szkic-zlecenia';
+export const EDIT_DRAFT_PREFIX = 'pf-edycja-zlecenia-';
 
 export interface DraftInfo {
   /** Szkic nowego zlecenia z wpisanym czymkolwiek ważnym (adres, klient, telefon, opis). */

@@ -39,7 +39,7 @@ let roleCheckedAt = 0;
 let accountCheckedAt = 0;
 
 /** Telefon, z którego konta admin usunął konto: tu zapisujemy, żeby ekran logowania powiedział dlaczego. */
-export const ACCOUNT_REMOVED_KEY = 'ddd:konto-usuniete';
+export const ACCOUNT_REMOVED_KEY = 'pf:konto-usuniete';
 
 /**
  * Co minutę sprawdza, czy konto nadal jest w firmie. Usunięte konto (albo usunięte z firmy) jest od razu wylogowane,
@@ -62,7 +62,7 @@ async function checkAccount(): Promise<boolean> {
   const { disableSync } = await import('./engine');
   await disableSync({ wipe: true });
   try {
-    for (const key of Object.keys(localStorage)) if (key.startsWith('ddd:')) localStorage.removeItem(key);
+    for (const key of Object.keys(localStorage)) if (key.startsWith('pf:')) localStorage.removeItem(key);
     localStorage.setItem(ACCOUNT_REMOVED_KEY, new Date().toISOString());
   } catch {
     // Bez pamięci przeglądarki ekran logowania po prostu nie poda powodu.

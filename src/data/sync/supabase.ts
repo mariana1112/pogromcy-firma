@@ -20,7 +20,7 @@ import { SyncError, type PushChange, type RemoteRecord, type SyncServer } from '
 let client: SupabaseClient | undefined;
 
 /** Klucz, pod którym telefon trzyma sesję logowania. */
-const AUTH_STORAGE_KEY = 'ddd-firma-auth';
+const AUTH_STORAGE_KEY = 'pogromcy-firma-auth';
 
 /**
  * Czy telefon ma zapisaną sesję logowania. Bez internetu wygasła sesja zostaje zapisana (odświeży się później);

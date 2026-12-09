@@ -802,8 +802,8 @@ describe('migracja bazy', () => {
 
   it('dane z bazy w wersji 1 przechodzą na najnowszą wersję bez zmiany znaczników', async () => {
     db.close();
-    await Dexie.delete('ddd-firma');
-    const old = new Dexie('ddd-firma');
+    await Dexie.delete('pogromcy-firma');
+    const old = new Dexie('pogromcy-firma');
     old.version(1).stores(V1_STORES);
     await old.open();
     await old.table('clients').add({ ...clientData('Sprzed migracji'), ...stamps, id: 'c1' });

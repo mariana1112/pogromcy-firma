@@ -89,7 +89,7 @@ function VisitRow({ visit, order, timeOnly, urgent, reason, next, pos }: { visit
   );
 }
 
-const SEEN_KEY = 'ddd:widziane-nowe';
+const SEEN_KEY = 'pf:widziane-nowe';
 
 function readSeen(): string[] {
   try {

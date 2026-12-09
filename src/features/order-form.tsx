@@ -127,7 +127,7 @@ const EMPTY: FormState = {
   invoiceName: '',
 };
 
-const DRAFT_KEY = 'ddd-szkic-zlecenia';
+const DRAFT_KEY = 'pf-szkic-zlecenia';
 
 /**
  * Domyślny termin nowego zlecenia: dziś, najbliższa pełna godzina (najwcześniej 8:00). Wieczorem (od 19:00) jutro 10:00.
@@ -1510,7 +1510,7 @@ export function OrderEditPage() {
   const [errors, setErrors] = useState<Errors>({});
   // Numer zlecenia do poprawienia (np. przepisany z kartki); pusty to bez zmiany.
   const [numberText, setNumberText] = useState('');
-  const editKey = `ddd-edycja-zlecenia-${id}${visitId ? `-${visitId}` : ''}`;
+  const editKey = `pf-edycja-zlecenia-${id}${visitId ? `-${visitId}` : ''}`;
 
   // Niezapisane zmiany są w pamięci przeglądarki: przejście do Google Maps albo zamknięcie aplikacji ich nie gubi.
   useEffect(() => {

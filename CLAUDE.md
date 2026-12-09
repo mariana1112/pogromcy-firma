@@ -4,6 +4,25 @@ Ten plik czyta każda nowa sesja Claude Code. Opisuje projekt, sposób pracy i z
 Szczegóły działania aplikacji: [README.md](README.md) i [docs/ARCHITEKTURA.md](docs/ARCHITEKTURA.md).
 Co i dlaczego zostało zrobione: [docs/HISTORIA.md](docs/HISTORIA.md).
 
+## To jest DRUGA aplikacja: wersja dla całej firmy
+
+Ten folder (`Desktop\aplikacja-firma`, repozytorium `mariana1112/pogromcy-firma`) to kopia aplikacji technika
+ze znacznika `przed-druga-aplikacja`, rozwijana według planu rozwoju (callcenter, role, wiele regionów).
+**Obecna aplikacja, z której technicy korzystają na co dzień, ma być nietknięta:**
+
+- Obecna: folder `Desktop\aplikacja`, repozytorium `mariana1112/ddd-firma`, adres mariana1112.github.io/ddd-firma,
+  produkcyjny projekt Supabase `srvhgpjknacwjormhdif`. **Z tego folderu nie łącz się z nim, nie wdrażaj tam migracji
+  ani funkcji, nie wysyłaj tam kodu.** Zdalne `obecna` służy tylko do pobierania poprawek (wysyłanie jest zablokowane).
+- Nowa: adres mariana1112.github.io/pogromcy-firma, **osobny projekt Supabase** (zakłada go użytkownik), jego adres
+  i klucz publiczny w Variables repozytorium `pogromcy-firma` i w `.env.local` tego folderu.
+- Obie strony są pod tym samym adresem mariana1112.github.io, więc dzielą pamięć przeglądarki w telefonie.
+  Dlatego tutaj baza w telefonie nazywa się `pogromcy-firma`, logowanie `pogromcy-firma-auth`, a klucze w pamięci
+  mają przedrostek `pf:`/`pf-` (w obecnej `ddd-firma`, `ddd:`/`ddd-`). **Nie wracaj do starych nazw.**
+  Format kopii zapasowej (`ddd-firma-backup`) zostaje ten sam, żeby dało się przenieść dane z obecnej aplikacji.
+- Podgląd na innych portach niż obecna (5183, 5184, 4183), żeby obie mogły działać naraz.
+- Poprawkę z obecnej aplikacji przenosisz tak: `git fetch obecna` i `git cherry-pick <commit>`.
+  Przy przenoszeniu sprawdź, czy nie przywraca starych nazw pamięci albo adresu ddd-firma.
+
 ## Kim jest użytkownik i jak z nim rozmawiać
 
 - Maurycy, admin firmy DDD „Pogromcy Insektów” (dezynsekcja, deratyzacja). Nie jest programistą.
@@ -41,7 +60,7 @@ npx vitest run            # testy (ok. 300)
 npm run build             # budowa
 ```
 
-Podgląd: `.claude/launch.json` ma serwer `ddd-firma-test` (port 5174, tryb `sandbox`, bez połączenia z serwerem firmy).
+Podgląd: `.claude/launch.json` ma serwer `firma-test` (port 5184, tryb `sandbox`, bez połączenia z serwerem firmy).
 Testuj w nim na widoku telefonu (preset mobile). W trybie dev można zmieniać dane testowe przez
 `await import('/src/data/repo.ts')` w konsoli.
 

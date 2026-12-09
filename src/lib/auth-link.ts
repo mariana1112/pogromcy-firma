@@ -4,8 +4,8 @@
  * sesji karty (nie do historii przeglądarki), a adres zmienia się na właściwy ekran.
  */
 
-const RECOVERY_KEY = 'ddd-odzyskiwanie';
-const INFO_KEY = 'ddd-link-info';
+const RECOVERY_KEY = 'pf-odzyskiwanie';
+const INFO_KEY = 'pf-link-info';
 
 export interface RecoveryLink {
   accessToken?: string;

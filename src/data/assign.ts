@@ -23,7 +23,7 @@ export async function assignVisit(visitId: string, person: Person | null): Promi
   );
 }
 
-const APP_URL = 'https://mariana1112.github.io/ddd-firma/';
+const APP_URL = 'https://mariana1112.github.io/pogromcy-firma/';
 
 /**
  * Wiadomość do technika (WhatsApp, SMS): termin, adres, co robimy, telefon klienta i link do zabiegu w aplikacji. Technik z innego regionu (`outside`) nie otworzy zlecenia w swojej aplikacji,

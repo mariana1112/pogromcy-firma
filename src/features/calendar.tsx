@@ -28,10 +28,10 @@ import { eventOnDay, eventType, listEvents, type CalendarEvent } from '../data/e
 import { AddChooser, EventSheet, type CalendarSpot } from './calendar-events';
 import { clockInWarsaw, firstName } from '../data/texts';
 
-const VIEW_KEY = 'ddd-kalendarz-widok';
+const VIEW_KEY = 'pf-kalendarz-widok';
 /** Oglądany dzień: po wejściu w zabieg i powrocie kalendarz jest tam, gdzie był (do zamknięcia aplikacji). */
-const DATE_KEY = 'ddd-kalendarz-data';
-const FROM_MONTH_KEY = 'ddd-kalendarz-z-miesiaca';
+const DATE_KEY = 'pf-kalendarz-data';
+const FROM_MONTH_KEY = 'pf-kalendarz-z-miesiaca';
 
 const WEEKDAYS = ['pon', 'wt', 'śr', 'czw', 'pt', 'sob', 'nd'];
 const MONTHS_GEN = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];

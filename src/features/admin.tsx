@@ -527,7 +527,7 @@ function SubstitutionsSection(props: { state: SyncState; regions: RegionRef[] })
 
 // ---------- Kody weryfikacyjne ----------
 
-const APP_URL = 'https://mariana1112.github.io/ddd-firma/';
+const APP_URL = 'https://mariana1112.github.io/pogromcy-firma/';
 const ADMIN_TARGET = 'admin';
 const ACCOUNTANT_TARGET = 'ksiegowa';
 

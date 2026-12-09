@@ -77,7 +77,7 @@ export function splitMentions(text: string, names: string[]): Array<{ text: stri
   return parts.filter((p) => p !== '').map((p) => ({ text: p, mention: p.startsWith('@') && sorted.includes(p.slice(1)) }));
 }
 
-const READ_KEY = 'ddd:czat-przeczytane';
+const READ_KEY = 'pf:czat-przeczytane';
 
 /** Kiedy ta osoba ostatnio czytała każdy kanał (tylko na tym telefonie). */
 export function readMap(): Record<string, string> {
